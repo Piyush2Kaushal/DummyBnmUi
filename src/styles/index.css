@@ -1,0 +1,16 @@
+@import "../../default_shadcn_theme.css";
+@import "tailwindcss";
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.container-page {
+  @apply max-w-7xl mx-auto px-4 lg:px-6;
+}
